@@ -1,0 +1,14 @@
+{
+  "name": "logo-to-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "imagetracerjs": "^1.2.6",
+    "playwright-core": "^1.50.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.186.0"
+  }
+}
