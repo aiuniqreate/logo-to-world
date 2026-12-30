@@ -80,4 +80,4 @@ If you copy the code, the licence says you must keep the AIUNIQreate copyright n
 
 More free kits: [@aiuniqreate on Instagram](https://instagram.com/aiuniqreate) · [all our skills](https://github.com/aiuniqreate/skills)
 
-Want this done for your brand, or a custom Claude skill for your team? [Start a project](https://aiuniqreate.apps.grok.bot/#brief).
+Want this done for your brand, or a custom Claude skill for your team? [Start a project](https://aiuniqreate.github.io/).
